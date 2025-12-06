@@ -1,0 +1,28 @@
+from random import randint
+
+class Animal:
+    def __init__(self, name, sound):
+        self.name = name
+        self.sound = sound
+
+    def make_sound(self):
+        print(f"{self.name} says {self.sound}")
+
+animals = ["dog", "cat", "bird", "lion", "elephant"]
+
+random_animal = animals[randint(0, len(animals) - 1)]
+if random_animal == "dog":
+    dog = Animal("Dog", "Woof")
+    dog.make_sound()
+elif random_animal == "cat":
+    cat = Animal("Cat", "Meow")
+    cat.make_sound()
+elif random_animal == "bird":
+    bird = Animal("Bird", "Tweet")
+    bird.make_sound()
+elif random_animal == "lion":
+    lion = Animal("Lion", "Roar")
+    lion.make_sound()
+else:
+    elephant = Animal("Elephant", "Trumpet")
+    elephant.make_sound()
